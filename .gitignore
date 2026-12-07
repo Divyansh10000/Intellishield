@@ -9,14 +9,14 @@ venv/
 .venv/
 ENV/
 
-# IntelliShield
+# IntelliShield - generated runtime data (regenerated on startup)
 data/intellishield.db
 data/intellishield.db-wal
 data/intellishield.db-shm
-models/*.joblib
-reports/*.pdf
-reports/*.csv
 *.log
+
+# NOTE: trained models and reports are DELIVERABLES and must be committed.
+# Do not ignore backend/models/*.joblib or reports/*.pdf
 
 # IDE
 .vscode/
